@@ -16,3 +16,12 @@
 ## Источники
 
 Задание опубликовано в [репозитории преподавателя](https://github.com/goncharovnikitos/headHunter-lab-example). Сведения об исходном материале приведены в [ATTRIBUTION.md](https://github.com/goncharovnikitos/headHunter-lab-example/blob/main/ATTRIBUTION.md).
+
+
+## Лабораторная работа 2
+
+Заикин Роман, ЕТ-213. Работа состоит из двух частей: базовый анализ заказов и прикладной анализ данных интернет-магазина.
+
+Инструменты: Python, NumPy, Pandas, Matplotlib, Jupyter Notebook.
+
+[Файлы и описание лабораторной работы](lab02/)
