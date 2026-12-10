@@ -1,0 +1,37 @@
+[
+  {
+    "файл": "apple.jpg",
+    "страница": "https://commons.wikimedia.org/wiki/File:Red-apple.jpg",
+    "автор": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Plismo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Plismo (page does not exist)\">Plismo</a>",
+    "лицензия": "CC BY-SA 3.0",
+    "ссылка на лицензию": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "файл": "banana.jpg",
+    "страница": "https://commons.wikimedia.org/wiki/File:Banana-Single.jpg",
+    "автор": "<a href=\"//commons.wikimedia.org/wiki/User:Evan-Amos\" title=\"User:Evan-Amos\">Evan-Amos</a>",
+    "лицензия": "CC BY-SA 3.0",
+    "ссылка на лицензию": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "файл": "orange.jpg",
+    "страница": "https://commons.wikimedia.org/wiki/File:Orange-Fruit-Pieces.jpg",
+    "автор": "<a href=\"//commons.wikimedia.org/wiki/User:Evan-Amos\" title=\"User:Evan-Amos\">Evan-Amos</a>",
+    "лицензия": "CC BY-SA 3.0",
+    "ссылка на лицензию": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "файл": "pear.jpg",
+    "страница": "https://commons.wikimedia.org/wiki/File:Pear_fruit.jpg",
+    "автор": "Dusan Bicanski",
+    "лицензия": "Public domain",
+    "ссылка на лицензию": ""
+  },
+  {
+    "файл": "tomato.jpg",
+    "страница": "https://commons.wikimedia.org/wiki/File:Tomato_(1).jpg",
+    "автор": "Renee Comet (Photographer)",
+    "лицензия": "Public domain",
+    "ссылка на лицензию": ""
+  }
+]

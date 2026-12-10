@@ -1,0 +1,123 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "lab_images/apple.jpg",
+      "width": 720,
+      "height": 540
+    },
+    {
+      "id": 2,
+      "file_name": "lab_images/banana.jpg",
+      "width": 960,
+      "height": 846
+    },
+    {
+      "id": 3,
+      "file_name": "lab_images/orange.jpg",
+      "width": 960,
+      "height": 616
+    },
+    {
+      "id": 4,
+      "file_name": "lab_images/pear.jpg",
+      "width": 960,
+      "height": 724
+    },
+    {
+      "id": 5,
+      "file_name": "lab_images/tomato.jpg",
+      "width": 960,
+      "height": 640
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        72,
+        54,
+        576,
+        432
+      ],
+      "area": 248832,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        96,
+        84,
+        768,
+        676
+      ],
+      "area": 519168,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 3,
+      "bbox": [
+        96,
+        61,
+        768,
+        492
+      ],
+      "area": 377856,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 4,
+      "bbox": [
+        96,
+        72,
+        768,
+        579
+      ],
+      "area": 444672,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 5,
+      "category_id": 5,
+      "bbox": [
+        96,
+        64,
+        768,
+        512
+      ],
+      "area": 393216,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "apple"
+    },
+    {
+      "id": 2,
+      "name": "banana"
+    },
+    {
+      "id": 3,
+      "name": "orange"
+    },
+    {
+      "id": 4,
+      "name": "pear"
+    },
+    {
+      "id": 5,
+      "name": "tomato"
+    }
+  ]
+}
